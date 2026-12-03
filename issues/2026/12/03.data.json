@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T02:27:11+00:00",
+  "errors": [
+    "weather: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ],
+  "rates": {
+    "source": "בנק ישראל",
+    "rates": [
+      {
+        "code": "USD",
+        "rate": 3.258,
+        "change": 0.001,
+        "as_of": "2026-12-02"
+      },
+      {
+        "code": "EUR",
+        "rate": 3.5407,
+        "change": -0.0161,
+        "as_of": "2026-12-02"
+      }
+    ]
+  }
+}
