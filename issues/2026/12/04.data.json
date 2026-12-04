@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T04:24:16+00:00",
+  "errors": [
+    "weather: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ],
+  "rates": {
+    "source": "בנק ישראל",
+    "rates": [
+      {
+        "code": "USD",
+        "rate": 3.27,
+        "change": 0.012,
+        "as_of": "2026-12-03"
+      },
+      {
+        "code": "EUR",
+        "rate": 3.5405,
+        "change": -0.0002,
+        "as_of": "2026-12-03"
+      }
+    ]
+  },
+  "shabbat": {
+    "source": "Hebcal",
+    "parasha": "פרשת וישב",
+    "cities": [
+      {
+        "name": "ירושלים",
+        "candles": "15:54",
+        "havdalah": "17:14"
+      },
+      {
+        "name": "תל אביב",
+        "candles": "16:15",
+        "havdalah": "17:16"
+      },
+      {
+        "name": "חיפה",
+        "candles": "16:03",
+        "havdalah": "17:13"
+      },
+      {
+        "name": "באר שבע",
+        "candles": "16:17",
+        "havdalah": "17:17"
+      }
+    ]
+  }
+}
