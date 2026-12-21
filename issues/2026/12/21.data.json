@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T10:42:12+00:00",
+  "errors": [],
+  "weather": {
+    "source": "Open-Meteo",
+    "cities": [
+      {
+        "name": "ירושלים",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "max": 14,
+            "min": 7,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:34",
+            "sunset": "16:39"
+          },
+          {
+            "date": "2026-12-22",
+            "max": 16,
+            "min": 8,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:35",
+            "sunset": "16:39"
+          },
+          {
+            "date": "2026-12-23",
+            "max": 18,
+            "min": 11,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:35",
+            "sunset": "16:40"
+          },
+          {
+            "date": "2026-12-24",
+            "max": 21,
+            "min": 14,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:36",
+            "sunset": "16:41"
+          },
+          {
+            "date": "2026-12-25",
+            "max": 20,
+            "min": 14,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:36",
+            "sunset": "16:41"
+          },
+          {
+            "date": "2026-12-26",
+            "max": 19,
+            "min": 11,
+            "rain": 2,
+            "condition": "fog",
+            "sunrise": "06:37",
+            "sunset": "16:42"
+          },
+          {
+            "date": "2026-12-27",
+            "max": 19,
+            "min": 12,
+            "rain": 12,
+            "condition": "fog",
+            "sunrise": "06:37",
+            "sunset": "16:42"
+          }
+        ]
+      },
+      {
+        "name": "תל אביב",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "max": 20,
+            "min": 6,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:37",
+            "sunset": "16:40"
+          },
+          {
+            "date": "2026-12-22",
+            "max": 21,
+            "min": 8,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:37",
+            "sunset": "16:40"
+          },
+          {
+            "date": "2026-12-23",
+            "max": 22,
+            "min": 10,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:38",
+            "sunset": "16:41"
+          },
+          {
+            "date": "2026-12-24",
+            "max": 27,
+            "min": 14,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:38",
+            "sunset": "16:41"
+          },
+          {
+            "date": "2026-12-25",
+            "max": 24,
+            "min": 15,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:39",
+            "sunset": "16:42"
+          },
+          {
+            "date": "2026-12-26",
+            "max": 21,
+            "min": 14,
+            "rain": 2,
+            "condition": "fog",
+            "sunrise": "06:39",
+            "sunset": "16:42"
+          },
+          {
+            "date": "2026-12-27",
+            "max": 22,
+            "min": 12,
+            "rain": 11,
+            "condition": "showers",
+            "sunrise": "06:39",
+            "sunset": "16:43"
+          }
+        ]
+      },
+      {
+        "name": "חיפה",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "max": 18,
+            "min": 11,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:38",
+            "sunset": "16:37"
+          },
+          {
+            "date": "2026-12-22",
+            "max": 19,
+            "min": 13,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:38",
+            "sunset": "16:38"
+          },
+          {
+            "date": "2026-12-23",
+            "max": 20,
+            "min": 15,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:39",
+            "sunset": "16:38"
+          },
+          {
+            "date": "2026-12-24",
+            "max": 22,
+            "min": 19,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:39",
+            "sunset": "16:39"
+          },
+          {
+            "date": "2026-12-25",
+            "max": 24,
+            "min": 16,
+            "rain": 4,
+            "condition": "cloudy",
+            "sunrise": "06:40",
+            "sunset": "16:40"
+          },
+          {
+            "date": "2026-12-26",
+            "max": 20,
+            "min": 13,
+            "rain": 10,
+            "condition": "fog",
+            "sunrise": "06:40",
+            "sunset": "16:40"
+          },
+          {
+            "date": "2026-12-27",
+            "max": 21,
+            "min": 11,
+            "rain": 17,
+            "condition": "fog",
+            "sunrise": "06:40",
+            "sunset": "16:41"
+          }
+        ]
+      },
+      {
+        "name": "באר שבע",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "max": 19,
+            "min": 6,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:35",
+            "sunset": "16:42"
+          },
+          {
+            "date": "2026-12-22",
+            "max": 21,
+            "min": 8,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:36",
+            "sunset": "16:43"
+          },
+          {
+            "date": "2026-12-23",
+            "max": 22,
+            "min": 13,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:36",
+            "sunset": "16:43"
+          },
+          {
+            "date": "2026-12-24",
+            "max": 25,
+            "min": 18,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:36",
+            "sunset": "16:44"
+          },
+          {
+            "date": "2026-12-25",
+            "max": 27,
+            "min": 13,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:37",
+            "sunset": "16:44"
+          },
+          {
+            "date": "2026-12-26",
+            "max": 20,
+            "min": 13,
+            "rain": 2,
+            "condition": "fog",
+            "sunrise": "06:37",
+            "sunset": "16:45"
+          },
+          {
+            "date": "2026-12-27",
+            "max": 24,
+            "min": 13,
+            "rain": 8,
+            "condition": "fog",
+            "sunrise": "06:38",
+            "sunset": "16:45"
+          }
+        ]
+      },
+      {
+        "name": "טבריה",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "max": 21,
+            "min": 12,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:36",
+            "sunset": "16:35"
+          },
+          {
+            "date": "2026-12-22",
+            "max": 22,
+            "min": 12,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:36",
+            "sunset": "16:36"
+          },
+          {
+            "date": "2026-12-23",
+            "max": 23,
+            "min": 14,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:37",
+            "sunset": "16:36"
+          },
+          {
+            "date": "2026-12-24",
+            "max": 24,
+            "min": 17,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:37",
+            "sunset": "16:37"
+          },
+          {
+            "date": "2026-12-25",
+            "max": 26,
+            "min": 16,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:38",
+            "sunset": "16:37"
+          },
+          {
+            "date": "2026-12-26",
+            "max": 24,
+            "min": 15,
+            "rain": 0,
+            "condition": "partly",
+            "sunrise": "06:38",
+            "sunset": "16:38"
+          },
+          {
+            "date": "2026-12-27",
+            "max": 24,
+            "min": 12,
+            "rain": 12,
+            "condition": "showers",
+            "sunrise": "06:39",
+            "sunset": "16:39"
+          }
+        ]
+      },
+      {
+        "name": "אילת",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "max": 22,
+            "min": 14,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:30",
+            "sunset": "16:45"
+          },
+          {
+            "date": "2026-12-22",
+            "max": 25,
+            "min": 14,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:31",
+            "sunset": "16:46"
+          },
+          {
+            "date": "2026-12-23",
+            "max": 26,
+            "min": 16,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:31",
+            "sunset": "16:46"
+          },
+          {
+            "date": "2026-12-24",
+            "max": 28,
+            "min": 17,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:32",
+            "sunset": "16:47"
+          },
+          {
+            "date": "2026-12-25",
+            "max": 28,
+            "min": 17,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:32",
+            "sunset": "16:47"
+          },
+          {
+            "date": "2026-12-26",
+            "max": 25,
+            "min": 18,
+            "rain": 0,
+            "condition": "cloudy",
+            "sunrise": "06:32",
+            "sunset": "16:48"
+          },
+          {
+            "date": "2026-12-27",
+            "max": 27,
+            "min": 17,
+            "rain": 7,
+            "condition": "cloudy",
+            "sunrise": "06:33",
+            "sunset": "16:48"
+          }
+        ]
+      }
+    ]
+  },
+  "rates": {
+    "source": "בנק ישראל",
+    "rates": [
+      {
+        "code": "USD",
+        "rate": 3.321,
+        "change": -0.042,
+        "as_of": "2026-12-18"
+      },
+      {
+        "code": "EUR",
+        "rate": 3.5607,
+        "change": -0.0417,
+        "as_of": "2026-12-18"
+      }
+    ]
+  }
+}
